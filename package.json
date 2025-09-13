@@ -1,0 +1,24 @@
+{
+  "name": "bootcamp-fullstack-mobile-project03",
+  "version": "1.0.0",
+  "description": "Vamos construir um kit de utilidades para um e-commerce, o projeto deve ser escalável para ter adição de novas features.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ClaudiaACGS/Bootcamp-FullStack-Mobile-Project03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ClaudiaACGS/Bootcamp-FullStack-Mobile-Project03/issues"
+  },
+  "homepage": "https://github.com/ClaudiaACGS/Bootcamp-FullStack-Mobile-Project03#readme",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "qrcode": "^1.5.4"
+  }
+}
